@@ -1,5 +1,6 @@
 # 1D Neutron Diffusion Reactor Simulator
 
+[![CI](https://github.com/Arashsyberbrother/neutron-diffusion-reactor-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Arashsyberbrother/neutron-diffusion-reactor-simulator/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Code Style: Black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
