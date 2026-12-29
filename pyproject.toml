@@ -1,11 +1,11 @@
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "neutron-diffusion-reactor-simulator"
 version = "0.1.0"
-description = "A scientific 1D neutron diffusion eigenvalue solver and reactor physics analysis framework."
+description = "1D one-group neutron diffusion eigenvalue solver for bare and reflected slab cores."
 readme = "README.md"
 authors = [
     { name = "Arash Mohammadrezaei", email = "arashrezaii28@gmail.com" }
@@ -19,9 +19,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = [
-    "pytest>=7.4.0",
-]
+dev = ["pytest>=7.4.0"]
 
 [project.scripts]
 neutron-diffusion = "neutron_diffusion.cli:main"
@@ -32,5 +30,4 @@ where = ["src"]
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
-python_files = ["test_*.py"]
-python_functions = ["test_*"]
+addopts = "-v"
